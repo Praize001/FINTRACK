@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>FinTrack - Student Finance Manager</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body>
+
+<header>
+<h1>FinTrack</h1>
+<p>Smart Financial Management for Students</p>
+</header>
+
+<nav>
+<button onclick="showSection('dashboard')">Dashboard</button>
+<button onclick="showSection('budget')">Budget Planner</button>
+<button onclick="showSection('savings')">Savings Goal</button>
+<button onclick="showSection('tips')">Financial Tips</button>
+</nav>
+
+<div class="container">
+
+<section id="dashboard" class="active">
+<h2>Expense Tracker</h2>
+
+<input id="desc" placeholder="Description">
+<input id="amount" type="number" placeholder="Amount">
+<button onclick="addTransaction()">Add</button>
+
+<ul id="transactionList"></ul>
+
+<h3>Total Balance: ₦ <span id="balance">0</span></h3>
+
+<h3>Expenses Chart</h3>
+<canvas id="expenseChart" width="350" height="350"></canvas>
+</section>
+
+<section id="budget">
+<h2>Budget Planner</h2>
+
+<label>Monthly Income</label>
+<input id="income" type="number">
+
+<label>Total Expenses</label>
+<input id="expenses" type="number">
+
+<button onclick="calculateBudget()">Calculate</button>
+
+<h3 id="budgetResult"></h3>
+</section>
+
+<section id="savings">
+<h2>Savings Goal Tracker</h2>
+
+<label>Goal Amount</label>
+<input id="goal" type="number">
+
+<label>Saved Amount</label>
+<input id="saved" type="number">
+
+<button onclick="checkGoal()">Check Progress</button>
+
+<h3 id="goalResult"></h3>
+
+<h3>Savings Progress Chart</h3>
+<canvas id="savingsChart" width="350" height="350"></canvas>
+</section>
+
+<section id="tips">
+<h2>Financial Tips for Students</h2>
+
+<div class="tip">
+✔ Track your expenses daily
+</div>
+
+<div class="tip">
+✔ Always create a monthly budget
+</div>
+
+<div class="tip">
+✔ Save at least 20% of your income
+</div>
+
+<div class="tip">
+✔ Avoid unnecessary spending
+</div>
+
+</section>
+
+</div>
+
+<footer>
+<p>FinTrack © 2026 | Group 204 FinTech Project</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
